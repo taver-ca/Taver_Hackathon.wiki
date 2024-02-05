@@ -7,7 +7,7 @@ A list of people who contributed to the project, many thanks!
 * [Quinn Ceplis](https://www.linkedin.com/in/quinn-ceplis/): Original Backend
 * [Ihor Tsykalo](https://www.linkedin.com/in/ihor-tsykalo-331584b5/): Concert location and trace on map
 * [Ihor Reshetnov](https://www.linkedin.com/in/ihre23/): Artist icon on map
-* [Maurice Schmid](https://github.com/MauriceAndre): Refactored Backend with Swagger
+* [Maurice Schmid](https://github.com/MauriceAndre): Refactored Backend Into NestJS project with Swagger
 * [Michelle Li](https://www.linkedin.com/in/hello-michelle-alberta/): Home icon on map
 * [Bryan Tyrrell](https://www.linkedin.com/in/bryan-tyrrell-a02837156/): Map Style Switch
 * [Shivam Tiwari](https://www.linkedin.com/in/shivam-k-tiwari/): Map Styling
