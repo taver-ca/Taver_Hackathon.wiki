@@ -12,3 +12,5 @@ A list of people who contributed to the project, many thanks!
 * [Bryan Tyrrell](https://www.linkedin.com/in/bryan-tyrrell-a02837156/): Map Style Switch
 * [Shivam Tiwari](https://www.linkedin.com/in/shivam-k-tiwari/): Map Styling
 * [Patrick Orihuela](https://www.linkedin.com/in/patrick-orihuela/): Filtering Artist Concerts by Start Date & End Date
+* [Lei Wang](https://www.linkedin.com/in/leiwang2023): Custom Name For Share Image
+* [Vrushali Ponkia](https://www.linkedin.com/in/vrushali-ponkia/): Single Artist Mode: Detail Of All Upcoming Concerts For A Single Artist
