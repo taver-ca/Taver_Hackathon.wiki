@@ -1,9 +1,6 @@
 Welcome to the Taver_Hackathon wiki!
 
-
-A list of people who contributed to the project, many thanks!
-
-* [Sam Bao](https://www.linkedin.com/in/samtheoneman/): Spotify Integration/Data Scraping, Front End/Project setup, ASP.NET Core Backend, Deployment, Concert List, Logo.
+* [Sam Bao](https://www.linkedin.com/in/samtheoneman/): Spotify Integration/Data Scraping, Front End/Project setup, ASP.NET Core Backend, Deployment, Concert List, Logo, Artist Search Verification.
 * [Quinn Ceplis](https://www.linkedin.com/in/quinn-ceplis/): Original Backend
 * [Ihor Tsykalo](https://www.linkedin.com/in/ihor-tsykalo-331584b5/): Concert location and trace on map
 * [Ihor Reshetnov](https://www.linkedin.com/in/ihre23/): Artist icon on map
