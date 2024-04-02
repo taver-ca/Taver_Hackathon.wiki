@@ -14,3 +14,4 @@ A list of people who contributed to the project, many thanks!
 * [Patrick Orihuela](https://www.linkedin.com/in/patrick-orihuela/): Filtering Artist Concerts by Start Date & End Date
 * [Lei Wang](https://www.linkedin.com/in/leiwang2023): Custom Name For Share Image
 * [Vrushali Ponkia](https://www.linkedin.com/in/vrushali-ponkia/): Single Artist Mode: Detail Of All Upcoming Concerts For A Single Artist
+* [Kevin Lim](https://www.linkedin.com/in/haebinlim/): Artist Concert Location Clustering On Google Maps
