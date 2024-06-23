@@ -14,4 +14,5 @@ A list of people who contributed to the project, many thanks!
 * [Lei Wang](https://www.linkedin.com/in/leiwang2023): Custom Name For Share Image
 * [Vrushali Ponkia](https://www.linkedin.com/in/vrushali-ponkia/): Single Artist Mode: Detail Of All Upcoming Concerts For A Single Artist
 * [Kevin Lim](https://www.linkedin.com/in/haebinlim/): Artist Concert Location Clustering On Google Maps
+* [Santhosh Muthu](https://www.linkedin.com/in/santhoshmuthu-17812497/) Front End Refactor
 * [Erick Romero](https://www.linkedin.com/in/erick-romero-s/overlay/about-this-profile/): Initial work on artist choice grouping
