@@ -16,3 +16,4 @@ A list of people who contributed to the project, many thanks!
 * [Kevin Lim](https://www.linkedin.com/in/haebinlim/): Artist Concert Location Clustering On Google Maps
 * [Santhosh Muthu](https://www.linkedin.com/in/santhoshmuthu-17812497/) Front End Refactor
 * [Erick Romero](https://www.linkedin.com/in/erick-romero-s/overlay/about-this-profile/): Initial work on artist choice grouping
+* [Basil John](https://www.linkedin.com/in/basil-john-86480017/): Artist/Concert hard limit, delete all functionality
