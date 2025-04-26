@@ -1,5 +1,5 @@
 REACT_APP_REDIRECT_URL = https://taver.ca/ShowSpotifyArtists 
-REACT_APP_BACKEND = http://localhost:31971/api
+REACT_APP_BACKEND = https://taverondemand.azurewebsites.net/api
 REACT_APP_SPOTIFY_CLIENTID = 03443a9e213f4dacb4e591779a560834 
 REACT_APP_GCP_KEY = AIzaSyBrho3RkNlDaztsqX0paNbBW4Do98758a4 
 REACT_APP_BACKEND_API_KEY = uqGMOi0PSuMyx1QvAxlq8cMqpjA6IEbM6vjq9I-ml9VoAzFuEYC2mA==
