@@ -20,4 +20,5 @@ A list of people who contributed to the project, many thanks!
 * [Jeevika Sirwani](https://www.linkedin.com/in/jeevika-sirwani-51a776212/): Spotify playlist URL validation
 * [Priya Mannur](https://github.com/priyamannur): Spotify playlist submit button validation
 * [Georgios Drivas](https://www.linkedin.com/in/drivasgeorgios/): Concert list count
-* [Oles Kravchenko](https://www.linked.com/in/oles-kravchenko/): Artist select/deselect
+* [Oles Kravchenko](https://www.linkedin.com/in/oles-kravchenko/): Artist select/deselect
+* [Ben Isenstein](https://www.linkedin.com/in/benisenstein/): Fixing Playlist import and Poster Name update issue
